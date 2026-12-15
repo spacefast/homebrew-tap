@@ -10,23 +10,23 @@ class Spacefast < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/spacefast/cli/releases/download/v0.17.0/spacefast-darwin-arm64.tar.gz"
-      sha256 "da5243e53b219a249403e82f69c846a06046bb37b97d9048026bdeb2264cf17f"
+      url "https://github.com/spacefast/cli/releases/download/v0.19.0/spacefast-darwin-arm64.tar.gz"
+      sha256 "6e9a1a8ff13999f2fda867c6de215c4145e2da26cb12880ce10fb0bd05a79b63"
     end
     on_intel do
-      url "https://github.com/spacefast/cli/releases/download/v0.17.0/spacefast-darwin-x64.tar.gz"
-      sha256 "d5aaa0cbb77dfc8ff56fa8e0313fd1bfc78838f75d3438cb3cd76d21c5f07c41"
+      url "https://github.com/spacefast/cli/releases/download/v0.19.0/spacefast-darwin-x64.tar.gz"
+      sha256 "b391b2491b2e55b61d5efa0a58fe5ab0644353e4c695ccc2a6e49f49eaeb1f25"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/spacefast/cli/releases/download/v0.17.0/spacefast-linux-arm64.tar.gz"
-      sha256 "3b67068308dd0747091d1bce731c69fe8620a1774bfd64d9f7177b1790a515ad"
+      url "https://github.com/spacefast/cli/releases/download/v0.19.0/spacefast-linux-arm64.tar.gz"
+      sha256 "481a2047fef79e6c3500b474c2d0d72c4289a70ed8810e063a7c74197149230f"
     end
     on_intel do
-      url "https://github.com/spacefast/cli/releases/download/v0.17.0/spacefast-linux-x64.tar.gz"
-      sha256 "258f535a2545bd8a33df9bbb38c81b0db68322ee89d20a97a35bf7c4ca2afa17"
+      url "https://github.com/spacefast/cli/releases/download/v0.19.0/spacefast-linux-x64.tar.gz"
+      sha256 "24221f9d1fbd497a1110144843d405ab26a368491c4eb1009ed807ee39061aa0"
     end
   end
 
