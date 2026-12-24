@@ -41,5 +41,5 @@ scripts/bump.sh            # latest release
 scripts/bump.sh 0.6.0      # or a specific version
 ```
 
-The script reads the release's `checksums.txt` and rewrites the four release URLs and
-checksums in `Formula/spacefast.rb`. Commit and push; CI installs and tests the formula.
+The script reads the release's `checksums.txt` and rewrites the version, the four release
+URLs and the checksums in `Formula/spacefast.rb`. Commit and push; CI installs and tests the formula.

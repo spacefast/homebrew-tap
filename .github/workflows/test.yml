@@ -40,8 +40,8 @@ jobs:
             NONINTERACTIVE=1 bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
           fi
           echo "/home/linuxbrew/.linuxbrew/bin" >> "$GITHUB_PATH"
-      # Runner images can carry an old Homebrew (one misread the version from the
-      # URL); test with the current release, as users get by default.
+      # Runner images can carry an old Homebrew. Test with the current release, as
+      # users get by default.
       - run: brew update
       # Tap this checkout by path so pull requests test their own formula changes.
       - run: brew tap spacefast/tap "$GITHUB_WORKSPACE"
@@ -49,4 +49,6 @@ jobs:
       - run: brew test spacefast/tap/spacefast
       - run: spacefast --version && sf --version
       - run: brew style spacefast/tap/spacefast
-      - run: brew audit --strict spacefast/tap/spacefast
+      # The current Homebrew can read the version from the URL and calls the
+      # version line redundant. Homebrew 4.6 needs it.
+      - run: brew audit --strict --except=version spacefast/tap/spacefast

@@ -31,6 +31,7 @@ path, version, *shas = ARGV
 targets = %w[darwin-arm64 darwin-x64 linux-arm64 linux-x64]
 src = File.read(path)
 src.gsub!(%r{/releases/download/v[^/]+/}, "/releases/download/v#{version}/")
+src.sub!(/^  version "[^"]+"$/, %(  version "#{version}")) or abort "could not find the version in #{path}"
 targets.zip(shas).each do |target, sha|
   src.sub!(/(spacefast-#{target}\.tar\.gz"\n\s+sha256 )"[0-9a-f]{64}"/) { %(#{$1}"#{sha}") } or
     abort "could not find #{target} in #{path}"
