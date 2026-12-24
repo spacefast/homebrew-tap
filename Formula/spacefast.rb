@@ -1,7 +1,11 @@
 class Spacefast < Formula
   desc "Command-line interface for publishing and managing Spacefast spaces"
   homepage "https://spacefast.com"
+  # Homebrew 4.6 reads "64" from arm64 or x64 in the URL. It then compares 64
+  # with 64 and never upgrades. The scheme makes 64 older than any real version.
+  version "0.19.0"
   license "MIT"
+  version_scheme 1
 
   livecheck do
     url :stable
